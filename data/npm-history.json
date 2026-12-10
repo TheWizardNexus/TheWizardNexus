@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T06:50:47.052Z",
+  "generatedAt": "2026-12-10T06:51:16.626Z",
   "maintainer": "thewizardnexus",
   "source": {
     "referenceProvider": "npm-stat.com",
-    "referenceUrl": "https://npm-stat.com/api/download-counts?author=thewizardnexus&from=2026-01-01&until=2026-12-07",
-    "referenceView": "https://npm-stat.com/charts.html?author=thewizardnexus&from=2026-01-01&to=2026-12-08",
+    "referenceUrl": "https://npm-stat.com/api/download-counts?author=thewizardnexus&from=2026-01-01&until=2026-12-08",
+    "referenceView": "https://npm-stat.com/charts.html?author=thewizardnexus&from=2026-01-01&to=2026-12-09",
     "referenceRole": "Optional, non-authoritative comparison only; never used to set or adjust published counts.",
     "authority": "Official npm download-count range API; sole authority for every published daily value and total.",
     "authorityDocumentation": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
@@ -13,16 +13,16 @@
       "https://api.npmjs.org/downloads/range/last-day/dbopfs"
     ],
     "officialUrls": [
-      "https://api.npmjs.org/downloads/range/2026-01-01:2026-12-07/dbopfs"
+      "https://api.npmjs.org/downloads/range/2026-01-01:2026-12-08/dbopfs"
     ],
     "semantics": "Successful package-tarball downloads, not unique people or verified installations.",
     "freshness": "The available-until date follows npm's official range/last-day endpoint, capped at the completed UTC day."
   },
   "period": {
     "requestedFrom": "2026-01-01",
-    "requestedUntil": "2026-12-08",
+    "requestedUntil": "2026-12-09",
     "availableFrom": "2026-01-01",
-    "availableUntil": "2026-12-07"
+    "availableUntil": "2026-12-08"
   },
   "packageCount": 1,
   "dates": [
@@ -366,7 +366,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "overall": [
     0,
@@ -709,12 +710,13 @@
     0,
     0,
     0,
+    1,
     1
   ],
-  "total": 209,
+  "total": 210,
   "dataQuality": {
-    "officialTotal": 209,
-    "npmStatReferenceTotal": 185,
+    "officialTotal": 210,
+    "npmStatReferenceTotal": 186,
     "officialMinusNpmStat": 24,
     "publishedTotalSource": "official npm range series",
     "correctedPointCount": 10,
@@ -734,7 +736,7 @@
   "packages": [
     {
       "name": "dbopfs",
-      "total": 209,
+      "total": 210,
       "downloads": [
         0,
         0,
@@ -1076,6 +1078,7 @@
         0,
         0,
         0,
+        1,
         1
       ]
     }
