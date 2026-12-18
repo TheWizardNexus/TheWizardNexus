@@ -20,8 +20,8 @@
 
 <!-- profile-telemetry-counts:start -->
 <p align="center">
-  <strong>16 published project sites · 89 mapped ecosystem points · 214 relationships · 11 public repositories</strong><br>
-  <sub><strong>220 official npm range downloads</strong> from January 1, 2026 through December 15, 2026 · npm-stat is an optional comparison only</sub><br>
+  <strong>16 published project sites · 89 mapped ecosystem points · 214 relationships · 12 public repositories</strong><br>
+  <sub><strong>223 official npm range downloads</strong> from January 1, 2026 through December 16, 2026 · npm-stat is an optional comparison only</sub><br>
   <a href="https://thewizardnexus.github.io/TheWizardNexus/"><strong>Navigate the live TWiN ecosystem atlas →</strong></a>
 </p>
 <!-- profile-telemetry-counts:end -->
@@ -231,6 +231,7 @@ Every public TWiN repository is listed here, including repositories without a li
   <li><a href="https://github.com/TheWizardNexus/SpellWire-Public-Message-Repo">SpellWire-Public-Message-Repo</a></li>
   <li><a href="https://github.com/TheWizardNexus/TheWizardNexus">TheWizardNexus</a></li>
   <li><a href="https://github.com/TheWizardNexus/TheWizardNexus.com">TheWizardNexus.com</a></li>
+  <li><a href="https://github.com/TheWizardNexus/twin-arcane">twin-arcane</a></li>
   <li><a href="https://github.com/TheWizardNexus/Zen-Sentry-Foundation">Zen-Sentry-Foundation</a></li>
 </ul>
 <!-- profile-public-repositories:end -->

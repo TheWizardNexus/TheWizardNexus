@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:40:42.843Z",
+  "generatedAt": "2026-12-18T06:42:02.792Z",
   "source": {
     "profile": "https://api.github.com/users/TheWizardNexus",
     "repositories": "https://api.github.com/users/TheWizardNexus/repos?per_page=100&type=owner"
@@ -15,13 +15,33 @@
     "following": 0
   },
   "counts": {
-    "total": 11,
-    "original": 11,
+    "total": 12,
+    "original": 12,
     "forks": 0,
     "archived": 0,
     "stars": 4
   },
   "repositories": [
+    {
+      "name": "twin-arcane",
+      "fullName": "TheWizardNexus/twin-arcane",
+      "description": "TWiN Arcane OS SDK MCP — 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
+      "explanation": "TWiN Arcane OS SDK MCP — 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
+      "url": "https://github.com/TheWizardNexus/twin-arcane",
+      "homepage": null,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "watchers": 0,
+      "archived": false,
+      "disabled": false,
+      "fork": false,
+      "topics": [],
+      "license": "MIT",
+      "createdAt": "2026-12-17T09:28:59Z",
+      "updatedAt": "2026-12-17T09:30:13Z"
+    },
     {
       "name": "bridge",
       "fullName": "TheWizardNexus/bridge",
