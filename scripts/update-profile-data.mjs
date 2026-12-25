@@ -21,11 +21,14 @@ const PERIODS = [
 ];
 
 const curatedHomepages = new Map([
-  ["Astrolabe", "https://thewizardnexus.github.io/Astrolabe/"],
-  ["arcane-os-sdk", "https://thewizardnexus.github.io/arcane-os-sdk/"],
-  ["DBOPFS", "https://thewizardnexus.github.io/DBOPFS/"],
-  ["DBOPFS-Studio", "https://thewizardnexus.github.io/DBOPFS-Studio/"],
-  ["TheWizardNexus", "https://thewizardnexus.github.io/TheWizardNexus/"],
+  ["Astrolabe", "https://astrolabe.thewizardnexus.com/"],
+  ["arcane-os-sdk", "https://github.com/TheWizardNexus/arcane-os-sdk"],
+  ["bridge", "https://bridge.thewizardnexus.com/"],
+  ["DBOPFS", "https://dbopfs.thewizardnexus.com/"],
+  ["DBOPFS-Studio", "https://dbopfs-studio.thewizardnexus.com/"],
+  ["TheWizardNexus", "https://thewizardnexus.com/"],
+  ["TheWizardNexus.com", "https://thewizardnexus.com/"],
+  ["Zen-Sentry-Foundation", "https://zsf.thewizardnexus.com/"],
 ]);
 
 const curatedDescriptions = new Map([
