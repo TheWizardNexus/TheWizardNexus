@@ -1,15 +1,15 @@
 <p align="center">
-  <a href="https://www.thewizardnexus.com/">
-    <img src="https://images.squarespace-cdn.com/content/v1/678ec555d4953e1e0a751f75/a4d575cd-05fa-4161-90f1-ab29b5455030/wizard_nexus_horizontal_transparent.png?format=1500w" width="760" alt="The Wizard Nexus LLC">
+  <a href="https://thewizardnexus.com/">
+    <img src="https://thewizardnexus.com/assets/wizard-nexus-banner.png" width="100%" alt="The Wizard Nexus LLC — Many roads. One mission. Hard systems. Human stakes.">
   </a>
 </p>
 
 <h3 align="center">Innovating behavioral health. Empowering communities. Powered by PreCrisis AI.</h3>
 
 <p align="center">
-  <a href="https://www.thewizardnexus.com/"><img alt="Website" src="https://img.shields.io/badge/Website-TheWizardNexus.com-6f42c1?style=for-the-badge"></a>
+  <a href="https://thewizardnexus.com/"><img alt="Website" src="https://img.shields.io/badge/Website-TheWizardNexus.com-6f42c1?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/company/the-wizard-nexus/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.thewizardnexus.com/"><img alt="PreCrisis AI" src="https://img.shields.io/badge/Explore-PreCrisis_AI-00897B?style=for-the-badge"></a>
+  <a href="https://precrisis.ai/"><img alt="PreCrisis AI" src="https://img.shields.io/badge/Explore-PreCrisis_AI-00897B?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ Every published TWiN GitHub Pages site is included below, including public sites
         <img src="https://thewizardnexus.github.io/arcane-os-sdk/assets/arcane-os-sdk-readme-header.png" width="100%" alt="Arcane OS SDK for building applications inside or outside Arcane OS">
       </a>
       <h3><a href="https://thewizardnexus.github.io/arcane-os-sdk/">Arcane OS SDK</a></h3>
-      <p><strong>Development.</strong> An SDK and CLI for building, testing, packaging, and managing Arcane applications inside or outside the ARCANE OS checkout.</p>
+      <p><strong>Released 1.1.1.</strong> An SDK and CLI for building, testing, packaging, and managing Arcane applications inside or outside the ARCANE OS checkout (dual-licensed AGPL-3.0 / commercial via TWiN LLC).</p>
       <p><a href="https://thewizardnexus.github.io/arcane-os-sdk/"><strong>Explore the SDK &rarr;</strong></a> &middot; <a href="https://github.com/TheWizardNexus/arcane-os-sdk">View public repository</a></p>
     </td>
   </tr>
@@ -144,12 +144,12 @@ Every published TWiN GitHub Pages site is included below, including public sites
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://thewizardnexus.github.io/Sentinel/">
+      <a href="https://sentinel.thewizardnexus.com/">
         <img src="https://thewizardnexus.github.io/Sentinel/public/og.png" width="100%" alt="Sentinel &mdash; provenance-first investigative intelligence">
       </a>
-      <h3><a href="https://thewizardnexus.github.io/Sentinel/">Sentinel</a></h3>
-      <p><strong>Development.</strong> Provenance-first investigative intelligence that turns complex records into source-cited, human-reviewed leads and reports.</p>
-      <p><a href="https://thewizardnexus.github.io/Sentinel/"><strong>Explore Sentinel &rarr;</strong></a></p>
+      <h3><a href="https://sentinel.thewizardnexus.com/">Sentinel</a></h3>
+      <p><strong>Live / active development.</strong> Provenance-first, non-discoverable investigative intelligence that turns complex records into source-cited, human-reviewed leads and reports.</p>
+      <p><a href="https://sentinel.thewizardnexus.com/"><strong>Open Sentinel &rarr;</strong></a> &middot; <a href="https://thewizardnexus.github.io/Sentinel/">Pages mirror</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://thewizardnexus.github.io/Scamurai/">
@@ -162,15 +162,31 @@ Every published TWiN GitHub Pages site is included below, including public sites
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://thewizardnexus.github.io/Redress/">
+      <a href="https://precrisis.ai/">
+        <img src="https://thewizardnexus.com/assets/precrisis-header.png" width="100%" alt="PreCrisis AI &mdash; local-first behavioral-health continuity">
+      </a>
+      <h3><a href="https://precrisis.ai/">PreCrisis AI</a></h3>
+      <p><strong>Live; private source.</strong> Local-first behavioral-health continuity designed to recognize emerging signs of risk early enough for meaningful human connection and intervention.</p>
+      <p><a href="https://precrisis.ai/"><strong>Open PreCrisis AI &rarr;</strong></a> &middot; <a href="https://bosslibraries.com/">BOSS Libraries (500 operators)</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://redress.thewizardnexus.com/">
         <img src="https://thewizardnexus.github.io/Redress/public/og.png" width="100%" alt="Redress &mdash; a source-grounded legal-practice workbench">
       </a>
-      <h3><a href="https://thewizardnexus.github.io/Redress/">Redress</a></h3>
-      <p><strong>Currently inside ARCANE OS.</strong> A source-grounded legal-practice workbench for organizing records, tracing claims to evidence, and preparing work for human review; no standalone release is claimed.</p>
-      <p><a href="https://thewizardnexus.github.io/Redress/"><strong>Explore Redress &rarr;</strong></a></p>
+      <h3><a href="https://redress.thewizardnexus.com/">Redress</a></h3>
+      <p><strong>Live workbench.</strong> A source-grounded legal-practice workbench for organizing records, tracing claims to evidence, and preparing work for human review.</p>
+      <p><a href="https://redress.thewizardnexus.com/"><strong>Open Redress &rarr;</strong></a> &middot; <a href="https://thewizardnexus.github.io/Redress/">Pages mirror</a></p>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://bridge.thewizardnexus.com/">
+        <img src="https://thewizardnexus.com/assets/twins-bridge-banner.png" width="100%" alt="TWiN's Bridge &amp; Roshi Local MCP Suite">
+      </a>
+      <h3><a href="https://bridge.thewizardnexus.com/">TWiN's Bridge &amp; Roshi MCP Suite</a></h3>
+      <p><strong>Live Chrome Web Store extension + 31+ standalone local MCPs.</strong> Authenticated browser bridge paired with 100% local-first MCP servers under dual licensing (AGPL-3.0 open non-commercial / Commercial Licenses via The Wizard Nexus LLC).</p>
+      <p><a href="https://bridge.thewizardnexus.com/"><strong>TWiN's Bridge &rarr;</strong></a> &middot; <a href="https://riaevangelist.github.io/roshi-environment-mcp/">Roshi MCP Docs</a> &middot; <a href="https://roshi.thewizardnexus.com/">Environment Storefront (staged)</a> &middot; <a href="https://github.com/TheWizardNexus/bridge">Bridge repo</a></p>
+    </td>
     <td width="50%" valign="top">
       <a href="https://thewizardnexus.github.io/Mystics-and-Minds/">
         <img src="https://thewizardnexus.github.io/Mystics-and-Minds/assets/mystics-minds-banner.png" width="100%" alt="Mystics and Minds — following the threads of human experience">
@@ -179,36 +195,34 @@ Every published TWiN GitHub Pages site is included below, including public sites
       <p><strong>Public site; private repository.</strong> Monthly reflections drawing on behavioral health, mythology, personal experience, and cultural stories to explore how people make meaning.</p>
       <p><a href="https://thewizardnexus.github.io/Mystics-and-Minds/"><strong>Read the reflections &rarr;</strong></a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://thewizardnexus.github.io/TheWizardNexus.com/">
-        <img src="https://thewizardnexus.github.io/TheWizardNexus.com/assets/wizard-nexus-social-preview-original.png?v=20260830c" width="100%" alt="The Wizard Nexus — many roads, one mission">
-      </a>
-      <h3><a href="https://thewizardnexus.github.io/TheWizardNexus.com/">TheWizardNexus.com</a></h3>
-      <p><strong>Public site and repository.</strong> The TWiN website brings responsible AI, behavioral-health expertise, and human-centered technology together across disciplines.</p>
-      <p><a href="https://thewizardnexus.github.io/TheWizardNexus.com/"><strong>Explore the website &rarr;</strong></a> &middot; <a href="https://github.com/TheWizardNexus/TheWizardNexus.com">View public repository</a></p>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://thewizardnexus.github.io/Zen-Sentry-Foundation/">
+      <a href="https://thewizardnexus.com/">
+        <img src="https://thewizardnexus.com/assets/wizard-nexus-social-preview-original.png?v=20260830c" width="100%" alt="The Wizard Nexus — many roads, one mission">
+      </a>
+      <h3><a href="https://thewizardnexus.com/">TheWizardNexus.com</a></h3>
+      <p><strong>Live site and public repository.</strong> The TWiN website brings responsible AI, software products, behavioral-health expertise, and human-centered services together across disciplines.</p>
+      <p><a href="https://thewizardnexus.com/"><strong>Explore TheWizardNexus.com &rarr;</strong></a> &middot; <a href="https://github.com/TheWizardNexus/TheWizardNexus.com">View public repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://zsf.thewizardnexus.com/">
         <img src="https://thewizardnexus.github.io/Zen-Sentry-Foundation/assets/zen-sentry-foundation-readme-header.png" width="100%" alt="Zen Sentry Foundation — earlier support through human connection">
       </a>
-      <h3><a href="https://thewizardnexus.github.io/Zen-Sentry-Foundation/">Zen Sentry Foundation</a></h3>
-      <p><strong>Public site and repository.</strong> A nonprofit focused on early awareness, resilience education, and practical resources for Veterans, first responders, high-trust professionals, and families.</p>
-      <p><a href="https://thewizardnexus.github.io/Zen-Sentry-Foundation/"><strong>Explore the foundation &rarr;</strong></a> &middot; <a href="https://github.com/TheWizardNexus/Zen-Sentry-Foundation">View public repository</a></p>
+      <h3><a href="https://zsf.thewizardnexus.com/">Zen Sentry Foundation</a></h3>
+      <p><strong>Live site and public repository.</strong> An independent 501(c)(3) nonprofit focused on early awareness, resilience education, and practical resources for Veterans, first responders, high-trust professionals, and families.</p>
+      <p><a href="https://zsf.thewizardnexus.com/"><strong>Explore Zen Sentry &rarr;</strong></a> &middot; <a href="https://github.com/TheWizardNexus/Zen-Sentry-Foundation">View public repository</a></p>
     </td>
   </tr>
 </table>
 
-### Awaiting public sites
+### Staging &amp; unreleased endpoints
 
-GitHub Pages is configured for the following repositories. These addresses returned **404** in the November 19, 2026 review. This describes their website addresses, not the availability of their applications or services.
+Public custom domains are live for [`thewizardnexus.com`](https://thewizardnexus.com/), [`zsf.thewizardnexus.com`](https://zsf.thewizardnexus.com/), [`precrisis.ai`](https://precrisis.ai/), [`bosslibraries.com`](https://bosslibraries.com/), [`sentinel.thewizardnexus.com`](https://sentinel.thewizardnexus.com/), [`redress.thewizardnexus.com`](https://redress.thewizardnexus.com/), and [`bridge.thewizardnexus.com`](https://bridge.thewizardnexus.com/). The [`roshi.thewizardnexus.com`](https://roshi.thewizardnexus.com/) Environment Storefront is staged ahead of Polar SKU cutover. The following internal/companion repositories do not yet publish standalone sites:
 
-| Project | Configured Pages address — currently unavailable |
+| Project | Configured address — awaiting launch |
 | --- | --- |
 | Arcane-PM | [Pages address](https://thewizardnexus.github.io/Arcane-PM/) |
-| BOSS | [Pages address](https://thewizardnexus.github.io/BOSS/) |
-| PreCrisis | [Pages address](https://thewizardnexus.github.io/PreCrisis/) |
 | SDE | [Pages address](https://thewizardnexus.github.io/SDE/) |
 | Stripe-Server | [Pages address](https://thewizardnexus.github.io/Stripe-Server/) |
 | TWiN-Server | [Pages address](https://thewizardnexus.github.io/TWiN-Server/) |
@@ -239,11 +253,14 @@ Every public TWiN repository is listed here, including repositories without a li
 ## What we do
 
 - **Behavioral health strategy** — PreCrisis-powered insights for readiness, resilience, and crisis prevention
-- **Program development & impact evaluation** — mission-fit programs, implementation tools, and measurable outcomes
+- **Program development & evaluation** — mission-fit programs, implementation tools, and measurable outcomes
 - **Policy & procedure engineering** — practical, culture-aware frameworks and crisis-response playbooks
-- **White-label PreCrisis implementations** — branded experiences, flexible licensing, and administrative controls
-- **Private AI deployments** — secure private-cloud and local implementations for sensitive environments
-- **Psy-cyber resilience** — behavioral-health-informed approaches to human and organizational security
+- **White-label PreCrisis** — branded experiences, flexible licensing, and administrative controls
+- **Private AI (cloud or local)** — secure private-cloud and local implementations for sensitive environments
+- **Private IL2–IL6 AI deployments** — governed architecture and isolation for regulated mission workloads
+- **Cyber Rainbow 6** — behavioral-health-informed executive & institutional psy-cyber resilience
+
+Explore all seven paths on [TheWizardNexus.com/work.html](https://thewizardnexus.com/work.html).
 
 ## Our mission
 
@@ -261,13 +278,13 @@ Our PreCrisis earlier-intervention lifecycle is:
 
 Founder and behavioral health strategist. JZ brings military behavioral health experience, community partnership, program design, policy development, suicide-prevention work, and a commitment to culturally responsive care.
 
-[Meet JZ →](https://www.thewizardnexus.com/about) · [Connect on LinkedIn →](https://www.linkedin.com/in/johannazollmann/)
+[Meet JZ →](https://thewizardnexus.com/people.html) · [Connect on LinkedIn →](https://www.linkedin.com/in/johannazollmann/)
 
 ### “Roshi”
 
 Chief Visionary and Resident Roshi. A U.S. Air Force cryptologic linguist and deep-tech builder whose work spans AI, cybersecurity, human-machine systems, resilient networks, and crisis-prevention technology.
 
-[Meet Roshi →](https://www.thewizardnexus.com/about) · [Connect on LinkedIn →](https://www.linkedin.com/in/turtlesallthewaydown/)
+[Meet Roshi →](https://thewizardnexus.com/people.html) · [Connect on LinkedIn →](https://www.linkedin.com/in/turtlesallthewaydown/)
 
 ## Build with us
 
@@ -275,11 +292,11 @@ We partner with leaders, clinicians, researchers, technologists, public institut
 
 <p align="center">
   <strong>The dojo is open.</strong><br><br>
-  <a href="https://www.thewizardnexus.com/services">Explore our services</a>
+  <a href="https://thewizardnexus.com/work.html">Explore our services</a>
   ·
-  <a href="https://www.thewizardnexus.com/about">Learn our story</a>
+  <a href="https://thewizardnexus.com/people.html">Learn our story</a>
   ·
-  <a href="https://www.thewizardnexus.com/#contact">Start a conversation</a>
+  <a href="https://thewizardnexus.com/contact.html">Start a conversation</a>
 </p>
 
 ---
