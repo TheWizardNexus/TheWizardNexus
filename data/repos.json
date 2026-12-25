@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T08:08:09.581Z",
+  "generatedAt": "2026-12-25T16:31:25.027Z",
   "source": {
     "profile": "https://api.github.com/users/TheWizardNexus",
     "repositories": "https://api.github.com/users/TheWizardNexus/repos?per_page=100&type=owner"
@@ -25,8 +25,8 @@
     {
       "name": "twin-arcane",
       "fullName": "TheWizardNexus/twin-arcane",
-      "description": "TWiN Arcane OS SDK MCP \u2014 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
-      "explanation": "TWiN Arcane OS SDK MCP \u2014 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
+      "description": "TWiN Arcane OS SDK MCP — 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
+      "explanation": "TWiN Arcane OS SDK MCP — 100% local-first MCP server, CLI & Cosmic Studio for Arcane OS SDK development",
       "url": "https://github.com/TheWizardNexus/twin-arcane",
       "homepage": null,
       "language": "Python",
@@ -65,7 +65,7 @@
     {
       "name": "TheWizardNexus",
       "fullName": "TheWizardNexus/TheWizardNexus",
-      "description": "GitHub profile for The Wizard Nexus \u2014 behavioral health innovation powered by PreCrisis AI.",
+      "description": "GitHub profile for The Wizard Nexus — behavioral health innovation powered by PreCrisis AI.",
       "explanation": "The public profile, ecosystem directory, verified telemetry, and project atlas for The Wizard Nexus.",
       "url": "https://github.com/TheWizardNexus/TheWizardNexus",
       "homepage": "https://thewizardnexus.com/",
